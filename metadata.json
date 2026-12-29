@@ -1,0 +1,6 @@
+{
+  "name": "futurea",
+  "description": "Automatize tarefas repetitivas e tenha site ou sistema sob medida. Peça um diagnóstico gratuito.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
